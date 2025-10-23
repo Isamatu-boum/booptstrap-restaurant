@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="bootstrap/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
+
+</head>
+
+<body>
+    <!-- section en-têtê -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Heroes Lounge</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#A propos">A propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- section hero -->
+    <section class="hero" id="Accueil">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="h1">Bienvenue a Heroes Lounge</h1>
+                    <p>Découvrez nos plats délicieux et notre ambiance chaleureuse.</p>
+                    <a href="#menu" class="btn btn-primary">Voir le Menu</a>
+                </div>
+                <div class="col-md-6">
+                    <img src="image/hero.jpg" alt="Restaurant" class="img-fluid" width="900px" height="300px">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section menu -->
+    <section class="menu my-5" id="menu">
+        <div class="container">
+            <h2 class="text-center mb-4">Notre Menu</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card mb-4" >
+                        <img src="image/jolof.jpg" class="card-img-top" alt="Plat 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Jolof</h5>
+                            <p class="card-text">Riz jolof épicé servi avec du poulet.</p>
+                            <p class="card-text"><strong>10.000FCFA</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card mb-4">
+                        <img src="image/salomon.jpg" class="card-img-top" alt="Plat 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Saumon Grillée </h5>
+                            <p class="card-text">Filet de saumon assaisonné et grillé à la perfection, servi avec une sauce au beurre citronné.</p>
+                            <p class="card-text"><strong>30.000FCFA</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card mb-4">
+                        <img src="image/spaghetti.jpg" class="card-img-top" alt="Plat 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Spaghetti</h5>
+                            <p class="card-text">Spaghetti avec de la viande hachée.</p>
+                            <p class="card-text"><strong>5.000FCFA</strong></p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section a propos -->
+    <section class="about my-5" id="A propos">
+        <div class="container">
+            <h2 class="text-center mb-4">A propos de nous</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>
+                        Bienvenue à Heroes Lounge, plus qu’un simple restaurant c’est un véritable lieu de vie où la
+                        gastronomie, la convivialité et la passion se rencontrent.
+                        Né du désir de créer un espace unique où chacun peut se sentir comme un héros du quotidien,
+                        Heroes Lounge célèbre la bonne humeur, les saveurs authentiques et les moments partagés.
+                        Chez nous, chaque plat raconte une histoire. Nos chefs associent recettes locales et
+                        inspirations du monde, en utilisant des produits frais, soigneusement sélectionnés pour garantir
+                        une expérience culinaire exceptionnelle. Que vous soyez amateur de grillades savoureuses, de
+                        cocktails raffinés ou de desserts gourmands, chaque bouchée est une invitation au plaisir et à
+                        la découverte.
+                        Mais Heroes Lounge, c’est aussi une ambiance. Un cadre moderne et élégant, pensé pour offrir
+                        confort et détente à tout moment de la journée  que ce soit pour un déjeuner d’affaires, un
+                        dîner entre amis, une soirée animée ou un brunch du week-end.
+                        Notre équipe, jeune, dynamique et passionnée, veille à ce que chaque visite soit mémorable.
+                        Sourire, service attentionné et musique d’ambiance font partie de notre signature.
+                        Notre mission est simple : faire de chaque client un héros, le temps d’un repas, d’une soirée ou
+                        d’un instant de partage.
+                        Parce qu’ici, la vraie vedette, c’est vous. </p>
+                </div>
+                <div class="col-md-6">
+                    <img src="image/about.jpg" alt="A propos" class="img-fluid" width="300px" height="500px">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section contact -->
+    <section class="contact my-5" id="contact">
+        <div class="container">
+            <h2 class="text-center mb-4">Contactez-nous</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Nom</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
+        </div>
+    </section>
+    <!-- section pied de page -->
+    <footer class="bg-light text-center py-4">
+        <div class="container">
+            <p>&copy; 2025 Heroes Lounge. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
